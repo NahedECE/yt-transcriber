@@ -6,7 +6,7 @@ class AppConfig {
   AppConfig._();
 
   static const String defaultBackendUrl =
-      'https://yt-transcriber-api.onrender.com';
+      'https://yt-transcriber-9682.onrender.com';
 
   static const Duration connectTimeout = Duration(seconds: 40);
   static const Duration receiveTimeout = Duration(seconds: 120);
