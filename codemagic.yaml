@@ -7,6 +7,11 @@ workflows:
       flutter: stable
       java: 17
     scripts:
+      - name: Configure Flutter JDK
+        script: |
+          if [ -n "$JAVA_HOME" ]; then
+            flutter config --jdk-dir="$JAVA_HOME"
+          fi
       - name: Get Flutter packages
         script: flutter pub get
       - name: Build release APK
