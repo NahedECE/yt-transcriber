@@ -1,0 +1,15 @@
+workflows:
+  android-apk-workflow:
+    name: Build Android APK
+    working_directory: mobile
+    max_build_duration: 60
+    environment:
+      flutter: stable
+      java: 17
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Build release APK
+        script: flutter build apk --release
+    artifacts:
+      - build/**/outputs/**/*.apk
